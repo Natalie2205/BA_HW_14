@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Form Style by Natalie</h1>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <section class="section">
+                <div class="side">
+                    <h2 class="title_2">Create an Account</h2>
+                    <form class="form">
+                        <div class="row">
+                            <div class="col col_half">
+                                <label for="first-name" class="label">First
+                                    Name</label>
+                                <input type="text" id="first-name" required>
+                            </div>
+                            <div class="col col_half">
+                                <label for="last-name" class="label">Last
+                                    Name</label>
+                                <input type="text" id="last-name" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col col_full">
+                                <label for="mail" class="label">E-mail</label>
+                                <input type="email" id="mail" required>
+                                <p class="text">We'll never share your email
+                                    with anyone else.</p>
+                            </div>
+                        </div>
+                        <div class="form__gender gender">
+                            <div class="gender__item">
+                                <label>
+                                    <input type="radio" name="gender" value="male">
+                                    <span class="gender__check"></span>
+                                    Male
+                                </label>
+                                <label>
+                                    <input type="radio" name="gender" value="female">
+                                    <span class="gender__check"></span>
+                                    Female
+                                </label>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col col_half">
+                                <label for="country" class="label">Country</label>
+                                <select name="country" id="country" class="select" required>
+                                    <option value="" selected disabled>Select</option>
+                                    <option value="Ukraine">Ukraine</option>
+                                    <option value="Italy">Italy</option>
+                                    <option value="Montenegro">Montenegro</option>
+                                </select>
+                            </div>
+                            <div class="col col_half">
+                                <label for="city" class="label">City</label>
+                                <input type="text" id="city" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <button class="btn btn_full">Sign Up</button>
+                        </div>
+                        <div class="terms">
+                            <p class="terms__text">By clicking the 'Sign Up' button, you confirm that you accept our
+                                <br>
+                                <a href="#" class="terms__link">Terms of Use</a>
+                                and
+                                <a href="#" class="terms__link">Privacy Policy</a>
+                            </p>
+                        </div>
+                        <div class="login">
+                            <p class="login__text">Have an account?</p>
+                            <a href="#" class="login__link">Log In</a>
+                        </div>
+                    </form>
+                </div>
+                <div class="side">
+                    <h2 class="title_2">Profile</h2>
+                    <div class="row">
+                        <button class="btn btn_min">Sign Up</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+</body>
+
+</html>
