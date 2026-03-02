@@ -90,7 +90,7 @@ input,
 }
 
 input:focus-visible,
-.select:focus-visible {
+.select:focus-visible, .btn-delete:hover {
     outline: 1px solid var(--background-btn);
 }
 
@@ -202,3 +202,47 @@ input[type="radio"]:checked~.gender__check::after {
     color: var(--background-btn);
 
 }
+
+.photo-box {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.user-photo {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+}
+
+.photo-input__label {
+    display: block;
+    height: 30px;
+    border: 1px solid #E4E4E4;
+    border-radius: var(--main-border-radius);
+    background-image: url(../assets/img/camera.svg);
+    background-repeat: no-repeat;
+    background-position: right 9px center;
+    background-size: 13px 12px;
+    cursor: pointer;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.btn-delete {
+    height: 30px;
+    width: 30px;
+    border: 1px solid #E4E4E4;
+    border-radius: var(--main-border-radius);
+    background-image: url(../assets/img/trash.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 16px;
+    margin-top: 14px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
